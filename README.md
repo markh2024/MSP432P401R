@@ -12,7 +12,7 @@ London UK DA68NP
 Bexleyheath 
 Kent DA6 8NP
 
-<span style="color:#f88;">Please see links for direct contact.</span>
+<span style="color:#f88;">Please see links for direct contact at end of this page .</span>
 
 
 </pre>
